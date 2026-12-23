@@ -427,11 +427,6 @@ export default {
     },
     {
       referencia:
-        'Montilla Buitrago, H. Y. (2024). Infraestructura tecnológica y logística, aspectos legales del e-commerce. Corporación Universitaria de Asturias. ',
-      link: 'https://www.centro-virtual.com/recursos/biblioteca/pdf/e-commerce/unidad2_pdf1.pdf',
-    },
-    {
-      referencia:
         'Montoya Correa, E. (2023). ¿Cómo mejorar los procesos logísticos del e-commerce mediante click and collect? Institución Universitaria de Envigado. ',
       link: 'https://bibliotecadigital.iue.edu.co/handle/20.500.12717/3032',
     },
